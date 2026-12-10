@@ -1,6 +1,6 @@
 # C-alcohol
 
-Static blood-alcohol calculator (`index.html`, `src/`), served by nginx (`Dockerfile`, `nginx.conf`) and deployed on Railway from the default branch `railway`. See `README.MD` for purpose and caveats.
+Static blood-alcohol calculator (`index.html`, `src/`), served by nginx (`Dockerfile`, `nginx.conf`). The default branch is `railway`; for where it runs, use the kitchen `find-production` skill. See `README.MD` for purpose and caveats.
 
 - There are no automated tests and no CI yet.
 - Completed plans under `docs/plans/` and `docs/brainstorms/` are history; the code in `src/` wins where they disagree.
